@@ -1,0 +1,22 @@
+.card-image::before {
+    content: '';
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    width: 3rem;
+    height: 3rem;
+    background-color: #86efac; /* Equivalent to bg-green-300 */
+    border-radius: 9999px; /* Equivalent to rounded-full */
+}
+
+.card-image::after {
+    content: '';
+    position: absolute;
+    bottom: 0.5rem;
+    right: 0.5rem;
+    width: 3rem;
+    height: 3rem;
+    background-color: white;
+    opacity: 0.6;
+    border-radius: 9999px; /* Equivalent to rounded-full */
+}
